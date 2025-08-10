@@ -78,3 +78,28 @@ footer {
     margin-top: 20px;
     color: #777;
 }
+
+/* --- Cài đặt cho Chế độ Tối --- */
+/* Các luật này CHỈ được áp dụng khi thẻ body có class="dark-mode" */
+
+body.dark-mode {
+    background-color: #333; /* Nền chuyển sang xám đậm */
+    color: #f4f4f4; /* Chữ chuyển sang xám nhạt */
+}
+
+body.dark-mode header {
+    background-color: #555; /* Nền header tối hơn một chút */
+}
+
+body.dark-mode main {
+    background: #444; /* Nền phần nội dung chính cũng tối đi */
+}
+
+body.dark-mode .post-item a {
+    background: #f4f4f4; /* Nút bấm đổi nền sáng */
+    color: #333; /* Chữ trên nút đổi thành màu tối */
+}
+
+body.dark-mode .post-item a:hover {
+    background: #fff; /* Hiệu ứng khi di chuột */
+}
